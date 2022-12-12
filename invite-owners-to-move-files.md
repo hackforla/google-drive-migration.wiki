@@ -1,5 +1,5 @@
 #### Invite file owners to our next file moving party
-
+We have not fleshed out all the steps for this yet.  
 
 ### Dependency
 50% of the projects have the `status: ready for invite` label.  The way to get this number is:
