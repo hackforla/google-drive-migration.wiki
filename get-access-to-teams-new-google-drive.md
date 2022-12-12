@@ -12,7 +12,7 @@ Copy this block to a comment on your issue
 
 
 ### If drivemigration@ does not have access
-- [ ] add `status: need shared drive access` label
+- [ ] add `status: needs shared drive access` label
 - [ ] unassign yourself from the issue
 - [ ] put issue back into the prioritized backlog column
 ```        
