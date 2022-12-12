@@ -5,7 +5,7 @@ Copy this block to a comment on your issue
 - [ ] If the Program Area is a Community of Practice, Go into the folder for the Communities of Practice
 - [ ] else, Go into the folder Projects by Program Area
   - [ ] Go into the folder for the Program Area
-- [ ] Find the folder for the project
+- [ ] Find the folder for the project or CoP
 - [ ] look for project name
 - [ ] open the drive
 - [ ] copy the URL from the URL bar at the top of the screen
