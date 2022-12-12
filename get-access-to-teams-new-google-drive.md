@@ -6,9 +6,9 @@ Copy this block to a comment on your issue
 - [ ] else, Go into the folder Projects by Program Area
   - [ ] Go into the folder for the Program Area
 - [ ] Find the folder for the project or CoP
-- [ ] look for project name
-- [ ] open the drive
-- [ ] copy the URL from the URL bar at the top of the screen
+- [ ] right click on its name and choose Get Link
+  - [ ] choose Copy Link
+  - [ ] Choose Done
 - [ ] Add the link to the drive to resource 2.3
 - [ ] remove the `status: needs new drive link` label
 - [ ] check the box for Check that drivemigration@ has access to New Google Drive for this project in the Action items of this issue
