@@ -6,6 +6,7 @@ Copy this block to a comment on your issue
 - [ ] Go into the folder for the Program Area
 - [ ] Find the old folder for the project
 - [ ] add old drive folder link to resource 2.2
+- [ ] remove the `status: needs old drive folder links` label
 
 ### If the old folder does not exist
 - [ ] add a comment with the text
