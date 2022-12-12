@@ -4,4 +4,5 @@
 - [ ] remove `status: needs program area`
 
 ### If no Program Area found
-If there is no program area for this project, add a comment and put this in the `Questions/Review` column of the project board.
+- [ ] add a comment 
+- [ ] Move the issue to the `Questions/Review` column of the project board.
