@@ -16,4 +16,6 @@ Copy this block to a comment on your issue
 - [ ] add the label `status: old drive not found`
 - [ ] unassign yourself from the issue
 - [ ] put issue into the Questions/Review column of the project board
+- [ ] check the box for Get Old Drive link in the Action items of this issue
+- [ ] Hide this comment as RESOLVED, you are finished with this step
 ````
