@@ -10,5 +10,5 @@ Copy this block to a comment on your issue
   ```
   I could not find a program area on the spreadsheet for this project
   ```
-- [ ] Move the issue to the `Questions/Review` column of the project board.
+- [ ] Move the issue to the `Questions/Review` column of the project board
 ````
