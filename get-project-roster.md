@@ -3,4 +3,5 @@
 - [ ] Add a link to the project roster to resource 2.4
 
 ### If Project Roster not found
-- [ ] Add 
+- [ ] add a comment 
+- [ ] Move the issue to the `Questions/Review` column of the project board.
