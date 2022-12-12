@@ -1,5 +1,5 @@
 #### Create Audit Template
-- [ ] go to `Template for Drive Audit` link (resource 1.4)
+- [ ] go to [Template for Drive Audit](https://docs.google.com/spreadsheets/d/1uw3SJHe2MOHGaCwbxnanLfqPvggGvLMqBAQloJBNirE/template/preview)
 - [ ] Select `USE TEMPLATE` button
    - [ ] add a link to the new document at resource 2.5
       - [ ] rename file to `[Replace Project Name] Drive Migration Audit`
