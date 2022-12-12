@@ -10,4 +10,4 @@
   ```
 - [ ] add the label `status: old drive not found`
 - [ ] unassign yourself from the issue
-- [ ] put issue back into the Questions/Review column
+- [ ] put issue into the Questions/Review column of the project board
