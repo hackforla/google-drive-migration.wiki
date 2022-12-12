@@ -7,7 +7,7 @@ Copy this block to a comment on your issue
 - [ ] remove the `status: needs folder links` label (if the old drive folder link is already in the resources)
 
 ### If drivemigration@ does not have access
-- [ ] add `label: need shared drive access`
+- [ ] add `status: need shared drive access` label
 - [ ] unassign yourself from the issue
 - [ ] put issue back into the prioritized backlog column
 ```        
