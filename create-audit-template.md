@@ -1,0 +1,13 @@
+#### Create Audit Template
+- [ ] go to `Template for Drive Audit` link (resource 1.4)
+- [ ] Select `USE TEMPLATE` button
+   - [ ] add a link to the new document at resource 2.5
+      - [ ] rename file to `[Replace Project Name] Drive Migration Audit`
+      - [ ] move file to project drive
+         - [ ] choose `move icon` or `file menu item, Move` in the [Replace Project Name] migration audit document
+         - [ ] use back arrow (top left)
+         - [ ] choose Shared Drives
+         - [ ] open project drive
+         - [ ] open folder inside project drive (with same name as project drive)
+         - [ ] choose `Move`
+- [ ] remove `status: needs audit template` label
