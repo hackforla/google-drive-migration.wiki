@@ -1,0 +1,11 @@
+#### Check that drivemigration@ has access to New Google Drive for this project
+- [ ] open resource 1.3 
+- [ ] search for project name
+- [ ] Answer if you find it
+    -  [ ] no
+        - [ ] if no, add `label: need shared drive access`
+        - [ ] unassign yourself from the issue
+        - [ ] put issue back into the prioritized backlog column
+    -  [ ] yes
+         - [ ] Add the link to the drive to resource 2.3 below
+         - [ ] remove the `status: needs folder links` label (if the old drive folder link is already in the resources)
