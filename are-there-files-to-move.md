@@ -1,6 +1,9 @@
+Copy this block to a comment on your issue
 ````
 ### Identify if there are files in the old folder
 - [ ] are there files to move?
+  - [ ] yes
+  - [ ] no
 
 ### If there are no files to move
 - [ ] add a comment with this text
