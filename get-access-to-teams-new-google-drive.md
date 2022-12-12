@@ -12,6 +12,7 @@ Copy this block to a comment on your issue
 - [ ] Add the link to the drive to resource 2.3
 - [ ] remove the `status: needs new drive link` label
 - [ ] check the box for Check that drivemigration@ has access to New Google Drive for this project in the Action items of this issue
+- [ ] Close the tabs you just opened (wiki and drive)
 - [ ] Hide this comment as RESOLVED, you are finished with this step
 
 
@@ -19,4 +20,5 @@ Copy this block to a comment on your issue
 - [ ] add `status: needs shared drive access` label
 - [ ] unassign yourself from the issue
 - [ ] put issue back into the prioritized backlog column
+- [ ] Close the tabs you just opened (wiki and drive)
 ```        
