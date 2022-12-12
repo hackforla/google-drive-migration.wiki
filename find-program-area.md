@@ -6,6 +6,7 @@ Copy this block to a comment on your issue
 - [ ] Add the program area name to resource 2.1
 - [ ] remove the `status: needs program area` label
 - [ ] check the box for Find Program Area in the Action items of this issue
+- [ ] Close the tabs you just opened (wiki and spreadsheet)
 - [ ] Hide this comment as RESOLVED, you are finished with this step
 
 
