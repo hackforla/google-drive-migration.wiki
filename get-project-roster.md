@@ -17,3 +17,5 @@ Copy this block to a comment on your issue
 - [ ] Move the issue to the `Questions/Review` column of the project board
 
 ````
+### Resource
+- [Search for a resource in a specific shared drive ](https://github.com/hackforla/admin/wiki/find-a-resource-in-a-shared-drive)
