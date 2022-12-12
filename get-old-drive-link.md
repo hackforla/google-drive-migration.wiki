@@ -5,9 +5,9 @@
 
 ### If the old folder does not exist
 - [ ] add a comment with the text
-             ```
-             There was no folder for this project in the old drive
-             ```
+  ```
+  There was no folder for this project in the old drive
+  ```
 - [ ] add the label `status: old drive not found`
 - [ ] unassign yourself from the issue
 - [ ] put issue back into the Questions/Review column
