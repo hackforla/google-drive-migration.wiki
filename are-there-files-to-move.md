@@ -1,7 +1,8 @@
 Copy this block to a comment on your issue
 ````
 ### Identify if there are files in the old folder
-- [ ] are there files to move?
+- [ ] Open the resource 2.2
+- [ ] are there files in it?
   - [ ] yes
     - [ ] Remove the `status: check if files to move` label
   - [ ] no
