@@ -5,7 +5,9 @@ Copy this block to a comment on your issue
 - [ ] Find the Program Area for the project on the spreadsheet
 - [ ] Add the program area name to resource 2.1
 - [ ] remove the `status: needs program area` label
+- [ ] check the box for Find Program Area in the Action items of this issue
 - [ ] Hide this comment as RESOLVED, you are finished with this step
+
 
 ### If no Program Area found
 - [ ] add this comment to your issue
