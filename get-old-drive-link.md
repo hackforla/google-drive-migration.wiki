@@ -1,5 +1,7 @@
 ### Get Old Drive link
 - [ ] Go to [HfLA old drive structure](https://drive.google.com/drive/u/0/folders/1mRmBMk6nEvylSOiC7l__XCx5qU3g9w-B)
+- [ ] Go into the folder for the projects or community of practices
+- [ ] Go into the folder for the Program Area
 - [ ] Find the old folder for the project
 - [ ] add old drive folder link to resource 2.2
 
