@@ -13,4 +13,7 @@ If your audit is complete on your issue, but we are not yet ready to invite peop
   C. get the total number of [open issues with `status: ready for invite` label](https://github.com/hackforla/google-drive-migration/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature%3A+Google+Drive+Migration%22+label%3A%22status%3A+ready+for+invite%22)
   D. Is C>=B
   ```
+- [ ] Add the `Dependency` label
+- [ ] Move issue to the icebox column on the project board
+- [ ] Unassign yourself
 ````
