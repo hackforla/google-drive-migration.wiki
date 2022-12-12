@@ -4,6 +4,8 @@ Copy this block to a comment on your issue
 - [ ] Search inside their new drive (resource 2.3) for their project roster
 - [ ] Add a link to the project roster to resource 2.4
 - [ ] Remove the `status: needs project roster` label
+- [ ] check the box for Get Project Roster link in the Action items of this issue
+- [ ] Hide this comment as RESOLVED, you are finished with this step
 
 ### If Project Roster not found in new drive
 - [ ] add this comment to your issue
