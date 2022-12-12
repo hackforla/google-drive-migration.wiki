@@ -1,6 +1,7 @@
 ### Get Old Drive link
 - [ ] [HfLA old drive structure](https://drive.google.com/drive/u/0/folders/1mRmBMk6nEvylSOiC7l__XCx5qU3g9w-B)
 - [ ] Find the old folder for the project
+- [ ] add old drive folder link to resource 2.2
 
 ### If the old folder does not exist
 - [ ] add a comment with the text
