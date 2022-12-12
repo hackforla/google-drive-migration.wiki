@@ -7,7 +7,8 @@ We have not fleshed out all the steps for this yet.  If you are done with all th
   - `dependency`
 - [ ] Move your issue to the icebox column on the project board
 - [ ] Add the following text to the top of the issue above the Overview section
-```
-### Dependency
-- [ ] Waiting on the instructions to be completed in the wiki page: [perform drive migration audit]
-```
+  ```
+  ### Dependency
+  - [ ] Waiting on the instructions to be completed in the wiki page: [perform drive migration audit](https://github.com/hackforla/google-drive-migration/wiki/perform-drive-migration-audit)
+   ```
+- [ ] Unassign yourself from this issue
