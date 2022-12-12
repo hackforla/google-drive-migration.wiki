@@ -1,7 +1,11 @@
 Copy this block to a comment on your issue
 ```
 ### Check that drivemigration@ has access to New Google Drive for this project
-- [ ] open [Google Shared Drive](https://drive.google.com/drive/shared-drives)
+- [ ] Go to [1. HfLA Shared Drive Portal](https://drive.google.com/drive/u/0/folders/1mRmBMk6nEvylSOiC7l__XCx5qU3g9w-B)
+- [ ] If the Program Area is a Community of Practice, Go into the folder for the Communities of Practice
+- [ ] else, Go into the folder Projects by Program Area
+  - [ ] Go into the folder for the Program Area
+- [ ] Find the old folder for the project
 - [ ] look for project name
 - [ ] open the drive
 - [ ] copy the URL from the URL bar at the top of the screen
