@@ -5,7 +5,7 @@ Copy this block to a comment on your issue
 - [ ] are there files in it?
   - [ ] yes
     - [ ] Remove the `status: check if files to move` label
-    - [ ] Hide this comment, you are finished with this step
+    - [ ] Hide this comment as RESOLVED, you are finished with this step
   - [ ] if no, continue below
 
 ### If there are no files to move
