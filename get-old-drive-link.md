@@ -18,5 +18,6 @@ Copy this block to a comment on your issue
 - [ ] unassign yourself from the issue
 - [ ] put issue into the Questions/Review column of the project board
 - [ ] check the box for Get Old Drive link in the Action items of this issue
+- [ ] remove the `status: needs old drive folder links` label
 - [ ] Hide this comment as RESOLVED, you are finished with this step
 ````
