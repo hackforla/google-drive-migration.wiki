@@ -1,5 +1,13 @@
 #### Perform Drive Migration Audit
 
-We have not fleshed out all the steps for this yet.  If you are done with all the prior steps, make sure your issue only has the following labels:
-- `feature: Google Drive Migration`
-- `status: audit drive`
+We have not fleshed out all the steps for this yet.  If you are done with all the prior step
+- [ ] make sure your issue has the following labels:
+  - `feature: Google Drive Migration`
+  - `status: audit drive`
+  - `dependency`
+- [ ] Move your issue to the icebox column on the project board
+- [ ] Add the following text to the top of the issue above the Overview section
+```
+### Dependency
+- [ ] Waiting on the instructions to be completed in the wiki page: [perform drive migration audit]
+```
