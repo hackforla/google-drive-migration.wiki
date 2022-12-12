@@ -3,7 +3,9 @@ Copy this block to a comment on your issue
 ### Identify if there are files in the old folder
 - [ ] are there files to move?
   - [ ] yes
+    - [ ] Remove the status: check if files to move
   - [ ] no
+    - [ ] Continue below
 
 ### If there are no files to move
 - [ ] add a comment with this text
@@ -12,5 +14,9 @@ Copy this block to a comment on your issue
   - [ ] has folders
   - [ ] does not have folders or files (entirely empty)
   ```
+- [ ] Remove the status: check if files to move
 - [ ] close issue
+
+
+
 ````
