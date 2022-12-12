@@ -4,6 +4,7 @@ Copy this block to a comment on your issue
 - [ ] Open [GDM: Active Project List](https://docs.google.com/spreadsheets/d/1S_g8fHmRhSIXI_VJMVDNdVg1XtN06QoTZtPC1O0GNnw/)
 - [ ] Find the Program Area for the project on the spreadsheet (add to resources 2.1)
 - [ ] remove the `status: needs program area` label
+- [ ] Hide this comment as RESOLVED, you are finished with this step
 
 ### If no Program Area found
 - [ ] add this comment to your issue
