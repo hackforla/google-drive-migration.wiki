@@ -1,3 +1,5 @@
+Copy this block to a comment on your issue
+```
 ### Check that drivemigration@ has access to New Google Drive for this project
 - [ ] open [Google Shared Drive](https://drive.google.com/drive/shared-drives)
 - [ ] look for project name
@@ -8,4 +10,4 @@
 - [ ] add `label: need shared drive access`
 - [ ] unassign yourself from the issue
 - [ ] put issue back into the prioritized backlog column
-        
+```        
