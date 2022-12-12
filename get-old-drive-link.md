@@ -8,6 +8,9 @@ Copy this block to a comment on your issue
 - [ ] Find the old folder for the project
 - [ ] add old drive folder link to resource 2.2
 - [ ] remove the `status: needs old drive folder links` label
+- [ ] check the box for Get Old Drive link in the Action items of this issue
+- [ ] Close the tabs you just opened (wiki and drive)
+- [ ] Hide this comment as RESOLVED, you are finished with this step
 
 ### If the old folder does not exist
 - [ ] add a comment with the text
