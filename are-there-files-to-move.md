@@ -5,6 +5,8 @@ Copy this block to a comment on your issue
 - [ ] are there files in it?
   - [ ] yes
     - [ ] Remove the `status: check if files to move` label
+    - [ ] check the box for Identify if there are files in the old folder in the Action items of this issue
+    - [ ] Close the tabs you just opened (wiki and drive)
     - [ ] Hide this comment as RESOLVED, you are finished with this step
   - [ ] if no, continue below
 
