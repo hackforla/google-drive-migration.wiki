@@ -1,6 +1,6 @@
 We have not fleshed out all the steps for this yet.  
 
-If you are done with all the prior steps in your issue, copy this block to a comment on your issue
+If you are done with all the prior steps in your issue, copy this block to a comment
 ````
 #### Prepare for audit
 - [ ] make sure your issue has the following labels:
