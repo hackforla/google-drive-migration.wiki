@@ -4,7 +4,7 @@ Copy this block to a comment on your issue
 - [ ] Go to [HfLA old drive structure](https://drive.google.com/drive/u/0/folders/1mRmBMk6nEvylSOiC7l__XCx5qU3g9w-B)
 - [ ] If the Program Area is a Community of Practice, Go into the folder for the Communities of Practice
 - [ ] else, Go into the folder Projects by Program Area
-- [ ] Go into the folder for the Program Area
+  - [ ] Go into the folder for the Program Area
 - [ ] Find the old folder for the project
 - [ ] add old drive folder link to resource 2.2
 - [ ] remove the `status: needs old drive folder links` label
