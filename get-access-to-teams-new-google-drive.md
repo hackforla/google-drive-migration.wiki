@@ -4,7 +4,7 @@ Copy this block to a comment on your issue
 - [ ] open [Google Shared Drive](https://drive.google.com/drive/shared-drives)
 - [ ] look for project name
 - [ ] Add the link to the drive to resource 2.3 below
-- [ ] remove the `status: needs folder links` label (if the old drive folder link is already in the resources)
+- [ ] remove the `status: needs new project drive access` label
 
 ### If drivemigration@ does not have access
 - [ ] add `status: need shared drive access` label
