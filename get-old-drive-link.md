@@ -6,6 +6,9 @@ Copy this block to a comment on your issue
 - [ ] else, Go into the folder Projects by Program Area
   - [ ] Go into the folder for the Program Area
 - [ ] Find the old folder for the project
+- [ ] Right-click on the drive, Choose Get Link
+  - [ ] Select Copy Link
+  - [ ] Select Done
 - [ ] add old drive folder link to resource 2.2
 - [ ] remove the `status: needs old drive folder links` label
 - [ ] check the box for Get Old Drive link in the Action items of this issue
