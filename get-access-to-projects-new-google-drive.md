@@ -5,10 +5,10 @@ Copy this block to a comment on your issue
 - [ ] If the Program Area is a Community of Practice, Go into the folder for the Communities of Practice
 - [ ] else, Go into the folder Projects by Program Area
   - [ ] Go into the folder for the Program Area
-- [ ] Find the folder for the project or CoP
-- [ ] right click on its name and choose Get Link
-  - [ ] choose Copy Link
-  - [ ] Choose Done
+- [ ] Find the folder shortcut for the project or CoP
+- [ ] open the folder shortcut
+- [ ] go up a level by choosing the name of the project or CoP
+- [ ] Copy the URL (it should be shorter than the usual google link)
 - [ ] Add the link to the drive to resource 2.3
 - [ ] remove the `status: needs new drive link` label
 - [ ] check the box for Check that drivemigration@ has access to New Google Drive for this project in the Action items of this issue
