@@ -16,7 +16,7 @@ Copy this block to a comment on your issue
 - [ ] remove `status: needs audit template` label
 - [ ] add `status: audit drive` label
 - [ ] check the box for Create Audit Template in the Action items of this issue
-- [ ] Close the tabs you just opened (wiki and spreadhseet)
+- [ ] Close the tabs you just opened (wiki and spreadsheet)
 - [ ] Hide this comment as RESOLVED, you are finished with this step
 
 ```
