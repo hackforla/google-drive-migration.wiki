@@ -1,9 +1,9 @@
-### Customize the issue
-Customize all the issues with the project name
+## Work plan for new team member
+
+### Customize all the issues
 1. using this label's search string [`status:customize issue`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+customize+issue%22)
 
-### Program Areas
-Attach all the program areas to all the issues  
+### Attach all the program areas to all the issues  
 1. using this label's search string [`needs: program area`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+program+area%22)
 
 ### Get old folder links & Check if files to move
@@ -19,4 +19,7 @@ Attach all the program areas to all the issues
 1. using this label's search string [`status: needs audit template`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+audit+template%22)
 
 
+## Work plan for senior member
+- Review the [Questions/Review](https://github.com/hackforla/google-drive-migration/projects/1#column-18952779) column processing issues as necessary
+- Review the [Icebox](https://github.com/hackforla/google-drive-migration/projects/1#column-18952775) column to see if there is anything that can be removed
  
