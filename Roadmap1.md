@@ -1,9 +1,13 @@
 ### Customize the issue
-[`status:customize issue`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+customize+issue%22)
+Customize all the issues with the project name
+1. using this label's search string [`status:customize issue`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+customize+issue%22)
 
 ### Program Areas
-Have a new person on the project go attach all the program areas to all the issues.  
-1. They can find the issues by using this labels search string [`needs: program area`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+program+area%22)
+Attach all the program areas to all the issues  
+1. using this label's search string [`needs: program area`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+program+area%22)
+
+### Get old folder links & Check if files to move
+1. using this label's search string [`status: needs old drive folder links`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+old+drive+folder+links%22)
 
 
  
