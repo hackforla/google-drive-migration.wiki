@@ -4,7 +4,7 @@ Copy this block to a comment on your issue
 - [ ] Use Google Drive Search + searching for spreadsheet and the word roster by using this link: https://drive.google.com/drive/u/0/search?q=title:roster%20type:spreadsheet
 - [ ] On the Google Drive Search bar, Choose the selector ![image](https://user-images.githubusercontent.com/37763229/207158386-bbea9874-16fb-45b4-8ed7-686eaeedf84f.png)
 - [ ] Choose `ANYWHERE` button next to Location
-  - [ ] Choose Shared Drives
+  - [ ] Choose the `>` that appears when you hover over Shared Drives
   - [ ] Choose the Drive for your project or CoP
   - [ ] Choose Select
   - [ ] Choose Search
