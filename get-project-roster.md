@@ -26,7 +26,7 @@ Copy this block to a comment on your issue
   - [ ] If you find one, add a link to it in the resources section with the text `OLD DRIVE ROSTER`
 - [ ] Move the issue to the `Questions/Review` column of the project board
 
-### Resource
+### Want to share the instructions about how to Search Google Drive?  Link to the below resource
 - [Search for a resource in a specific shared drive ](https://github.com/hackforla/admin/wiki/find-a-resource-in-a-shared-drive)
 
 ````
