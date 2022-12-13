@@ -14,4 +14,6 @@ If you are done with all the prior steps in your issue, copy this block to a com
   - [ ] Waiting on the instructions to be completed in the wiki page: [perform drive migration audit](https://github.com/hackforla/google-drive-migration/wiki/perform-drive-migration-audit)
    ```
 - [ ] Unassign yourself from this issue
+
+*Note: Do not hide this comment if it's the most recent action taken on the issue
 ````
