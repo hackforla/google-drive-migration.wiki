@@ -9,5 +9,8 @@ Attach all the program areas to all the issues
 ### Get old folder links & Check if files to move
 1. using this label's search string [`status: needs old drive folder links`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+old+drive+folder+links%22)
 
+### Checking to see if the hfla-email-all@hackforla.org account has access to the new drive and copying the link to the drive into the issue
+1. using this label's search string [`status: needs new drive link`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+new+drive+link%22)
+
 
  
