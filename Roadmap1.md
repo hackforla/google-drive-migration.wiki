@@ -7,6 +7,9 @@
 1. Add the project roster, using this label's search string [`status: needs project roster`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+project+roster%22)
 1. Create and place audit templates, using this label's search string [`status: needs audit template`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+audit+template%22)
 
+### How long will this work take
+[Current Estimate](https://github.com/hackforla/google-drive-migration/issues/63) is 4.625 hours 
+
 
 ## Work plan for senior member
 - Review the [Questions/Review](https://github.com/hackforla/google-drive-migration/projects/1#column-18952779) column processing issues as necessary
