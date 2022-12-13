@@ -1,8 +1,10 @@
 How long should things take
 
-* Customize all the issues
-* Attach all the program areas to all the issues
-* Get old folder links & Check if files to move
-* Check to see if the [drivemigration@hackforla.org](mailto:drivemigration@hackforla.org) (aka [hfla-email-all@hackforla.org](mailto:hfla-email-all@hackforla.org)) account has access to the new drive and copying the link to the drive into the issue
-* Add the project roster
-* Create and place audit templates
+* Customize all the issues (X min per issue =) 
+* Attach all the program areas to all the issues (X min per issue =) 
+* Get old folder links & Check if files to move (X min per issue =) 
+* Check to see if the [drivemigration@hackforla.org](mailto:drivemigration@hackforla.org) (aka [hfla-email-all@hackforla.org](mailto:hfla-email-all@hackforla.org)) account has access to the new drive and copying the link to the drive into the issue(X min per issue =) 
+* Add the project roster (X min per issue =) 
+* Create and place audit templates (X min per issue =) 
+
+Issues that you cannot do the task (they go into the Q  & R column) (task time + 1 min per issue = ) 
