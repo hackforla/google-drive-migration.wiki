@@ -11,6 +11,6 @@ Copy this block to a comment on your issue
          - [ ] choose Shared Drives
          - [ ] open project drive
          - [ ] open folder inside project drive (with same name as project drive)
-         - [ ] choose `Move`
+         - [ ] choose `Move here`
 - [ ] remove `status: needs audit template` label
 ```
