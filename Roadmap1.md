@@ -12,5 +12,11 @@ Attach all the program areas to all the issues
 ### Checking to see if the hfla-email-all@hackforla.org account has access to the new drive and copying the link to the drive into the issue
 1. using this label's search string [`status: needs new drive link`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+new+drive+link%22)
 
+### Adding the project roster
+1. using this label's search string [`status: needs project roster`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+project+roster%22)
+
+### Create and place audit templates
+1. using this label's search string [`status: needs audit template`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+audit+template%22)
+
 
  
