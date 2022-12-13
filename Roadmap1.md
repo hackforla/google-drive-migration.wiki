@@ -8,7 +8,7 @@
 1. Create and place audit templates, using this label's search string [`status: needs audit template`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+audit+template%22)
 
 ### How long will this work take
-[Current Estimate](https://github.com/hackforla/google-drive-migration/issues/63) is 4.625 hours + 15 getting setup & logging in to the drivemigration@hackforla.org email account
+[Current Estimate](https://github.com/hackforla/google-drive-migration/issues/63) for label work is 4.625 hours + 15 getting setup & logging in to the drivemigration@hackforla.org email account = 5 hours.
 
 
 ## Work plan for senior member
