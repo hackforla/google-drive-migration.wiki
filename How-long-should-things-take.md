@@ -7,4 +7,4 @@ How long should things take
 * Add the project roster (X min per issue =) 
 * Create and place audit templates (X min per issue =) 
 
-Issues that you cannot do the task (they go into the Q  & R column) (task time + 1 min per issue = ) 
+Issues that you cannot do the task (they go into the Q  & R column), if they require you to write up a unique note (task time + 1 min per issue = ) 
