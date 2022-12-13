@@ -1,7 +1,17 @@
 Copy this block to a comment on your issue
 ````
 ### Get Project Roster link
-- [ ] Search inside the new drive (resource 2.3) for the project roster (see resource below if you need guidance for how to search a specific Google Drive)
+- [ ] Use Google Drive Search + searching for spreadsheet and the word roster by using this link: https://drive.google.com/drive/u/0/search?q=title:roster%20type:spreadsheet
+- [ ] On the Google Drive Search bar, Choose the selector ![image](https://user-images.githubusercontent.com/37763229/207158386-bbea9874-16fb-45b4-8ed7-686eaeedf84f.png)
+- [ ] Choose Location
+  - [ ] Choose Shared Drives
+  - [ ] Choose the Drive for your project or CoP
+  - [ ] Choose Select
+  - [ ] Choose Search
+- [ ] Right-click on the roster
+  - [ ] Get Link
+  - [ ] Copy Link
+  - [ ] Done
 - [ ] Add a link to the project roster to resource 2.4
 - [ ] Remove the `status: needs project roster` label
 - [ ] check the box for Get Project Roster link in the Action items of this issue
