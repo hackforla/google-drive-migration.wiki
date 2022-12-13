@@ -12,5 +12,10 @@ Copy this block to a comment on your issue
          - [ ] open project drive
          - [ ] open folder inside project drive (with same name as project drive)
          - [ ] choose `Move here`
+         - [ ] choose `Move`
 - [ ] remove `status: needs audit template` label
+- [ ] check the box for Create Audit Template in the Action items of this issue
+- [ ] Close the tabs you just opened (wiki and spreadhseet)
+- [ ] Hide this comment as RESOLVED, you are finished with this step
+
 ```
