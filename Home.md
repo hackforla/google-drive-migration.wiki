@@ -28,6 +28,6 @@ This wiki has info about what we are doing and instructions on how to do specifi
 
 ## Documents and Resources specific to this project
 - [All Projects Initiatives Google Drive, Google Drive Migration folder](https://drive.google.com/drive/u/0/folders/10puxe0hJoQhJhicDAGULqaUqIv6BB2LL)
-- [GDM: Active Project List](https://docs.google.com/spreadsheets/d/1S_g8fHmRhSIXI_VJMVDNdVg1XtN06QoTZtPC1O0GNnw/edit)
+- [GDM: Active Project List](https://docs.google.com/spreadsheets/d/1S_g8fHmRhSIXI_VJMVDNdVg1XtN06QoTZtPC1O0GNnw/edit) - restricted by 
 - [Video: How to move files you have created](https://drive.google.com/file/d/1SMBIIB9BfLF0JCGk9AocBieHYxgNC5Q_/view?usp=sharing)
 - [Template: [Project initials] Drive Migration Audit](https://docs.google.com/spreadsheets/d/1uw3SJHe2MOHGaCwbxnanLfqPvggGvLMqBAQloJBNirE/template/preview)
