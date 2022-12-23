@@ -2,6 +2,9 @@ Welcome to the google-drive-migration wiki!
 
 This wiki has info about what we are doing and instructions on how to do specific tasks.
 
+## Prerequisite
+- All the Google Shared Drives and Templates can be accessed by the drivemigration@hackforla.org email (name changes from time to time), which can be accessed from the Google Drive Migration 1Password vault.  No one needs to be individually permissioned on the drives or documents in order to manage this project.
+
 ## Roadmap
 - [What tasks to do and for whom](Roadmap1)
 
