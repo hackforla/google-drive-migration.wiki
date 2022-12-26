@@ -10,6 +10,8 @@
 ### How long will this work take
 [Current Estimate](https://github.com/hackforla/google-drive-migration/issues/63) for label work is 4.625 hours + 15 getting setup & logging in to the drivemigration@hackforla.org email account = 5 hours.
 
+lost the notes, issue above makes no sense.  Update [New spreadsheet](https://docs.google.com/spreadsheets/d/1xcZD4Zpv-awSkpb_LSASP3KmSFe_6AYj8sxzMybcpa8/)
+
 
 ## Work plan for senior member
 - Review the [Questions/Review](https://github.com/hackforla/google-drive-migration/projects/1#column-18952779) column processing issues as necessary
