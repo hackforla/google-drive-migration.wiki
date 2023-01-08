@@ -3,7 +3,7 @@ Welcome to the google-drive-migration wiki!
 This wiki has info about what we are doing and instructions on how to do specific tasks.
 
 ## Prerequisite
-- All the Google Shared Drives and Templates can be accessed by the drivemigration@hackforla.org email (name changes from time to time), which can be accessed from the Google Drive Migration 1Password vault.  No one needs to be individually permissioned on the drives or documents in order to manage this project.
+- All the Google Shared Drives and Templates can be accessed by the hfla-email-all@hackforla.org email (name changes from time to time), which can be accessed from the Google Drive Migration 1Password vault.  No one needs to be individually permissioned on the drives or documents in order to manage this project.
 
 ## Roadmap
 - [What tasks to do and for whom](Roadmap1)
@@ -13,7 +13,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Find Program Area](find-program-area)
 - [Get Old Drive link](get-old-drive-link)
 - [Identify if there are files in the old folder](are-there-files-to-move)
-- [Check that drivemigration@ has access to New Google Drive for this project](get-access-to-teams-new-google-drive)
+- [Check that hfla-email-all@ has access to New Google Drive for this project](get-access-to-teams-new-google-drive)
 - [Get Project Roster link](get-project-roster)
 - [Create Audit Template](create-audit-template)
 
