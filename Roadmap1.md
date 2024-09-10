@@ -14,7 +14,8 @@ lost the notes, issue above makes no sense.  Update new spreadsheet [GDM: Audit 
 
 
 ## Work plan for senior member
-- Review the [Questions/Review](https://github.com/hackforla/google-drive-migration/projects/1#column-18952779) column processing issues as necessary
-- Review the [Icebox](https://github.com/hackforla/google-drive-migration/projects/1#column-18952775) column to see if there is anything that can be removed
-- Review the [In Progress](https://github.com/hackforla/google-drive-migration/projects/1#column-18952778) column
+On the [Admin: Project Team Tasks](https://github.com/orgs/hackforla/projects/7) and [Admin Project: Drive Migration Project Board](https://github.com/orgs/hackforla/projects/84)
+- Review the `Questions/Review` column processing issues as necessary
+- Review the `Icebox` column to see if there is anything that can be removed
+- Review the `In Progress` column
  
