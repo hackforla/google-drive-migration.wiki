@@ -5,7 +5,7 @@
 1. Get old folder links & Check if files to move, using this label's search string [`status: needs old drive folder links`](https://github.com/orgs/hackforla/projects/7/views/5?filterQuery=label%3A%22status%3A+needs+old+drive+folder+links%22)
 1. Check to see if the drivemigration@hackforla.org (aka hfla-email-all@hackforla.org) account has access to the new drive and copying the link to the drive into the issue, using this label's search string [`status: needs new drive link`](https://github.com/orgs/hackforla/projects/7/views/5?filterQuery=label%3A%22status%3A+needs+new+drive+link%22)
 1. Add the project roster, using this label's search string [`status: needs project roster`](https://github.com/orgs/hackforla/projects/7/views/5?filterQuery=label%3A%22status%3A+needs+project+roster%22)
-1. Create and place audit templates, using this label's search string [`status: needs audit template`](https://github.com/hackforla/google-drive-migration/projects/1?card_filter_query=label%3A%22status%3A+needs+audit+template%22)
+1. Create and place audit templates, using this label's search string [`status: needs audit template`](https://github.com/orgs/hackforla/projects/7/views/5?filterQuery=label%3A%22status%3A+needs+audit+template%22)
 
 ### How long will this work take
 [Current Estimate](https://github.com/hackforla/google-drive-migration/issues/63) for label work is 4.625 hours + 15 getting setup & logging in to the drivemigration@hackforla.org email account = 5 hours.
